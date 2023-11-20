@@ -32,7 +32,4 @@ if(!empty($_POST['email']) && !empty($_POST['password'])) {
         }else{ header('Location:login.php?login_err=already'); die(); 
         }
     }else{ header('Location:login.php'); die();}
-
-    
-   
 ?>
